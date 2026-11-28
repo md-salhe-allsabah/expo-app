@@ -73,7 +73,7 @@ const handleVerifyCheck = async () => {
   };
 
   const handleSkipForNow = () => {
-    router.replace("/home");
+    router.replace("/(tabs)");
   };
 
   const handleBackToLogin = async () => {

@@ -101,7 +101,7 @@ export default function RegisterForm({
       <View className="w-full items-center">
         {error ? (
           <Text className="text-red-500 text-sm font-medium">
-            {errorField} is incorrect
+            {errorField}
           </Text>
         ) : null}
       </View>

@@ -1,32 +1,40 @@
 import "../../global.css";
-import { router, Stack, useSegments } from "expo-router";
+import { Stack } from "expo-router";
+import * as SplashScreen from "expo-splash-screen";
 import { onAuthStateChanged, User } from "firebase/auth";
 import { useEffect, useState } from "react";
 import { auth } from "../../firebaseConfig";
 
-export default function RootLayout() {
+SplashScreen.preventAutoHideAsync();
 
-   const [user, setUser] = useState<User | null>(null);
+export default function RootLayout() {
+  const [user, setUser] = useState<User | null>(null);
   const [ready, setReady] = useState(false);
-  const segments = useSegments();
 
   useEffect(() => {
     return onAuthStateChanged(auth, (u) => {
       setUser(u);
       setReady(true);
+      SplashScreen.hideAsync();
     });
   }, []);
 
-  useEffect(() => {
-    if (!ready) return;
-    const onAuth = !segments[0];
-
-    if (user && onAuth) router.replace("/home");
-    if (!user && segments[0] === "home") router.replace("/");
-  }, [user, ready, segments]);
-
   if (!ready) return null;
 
+  return (
+    <Stack
+      screenOptions={{
+        headerShown: false,
+        navigationBarHidden: true,
+      }}
+    >
+      <Stack.Protected guard={!!user}>
+        <Stack.Screen name="(tabs)" />
+      </Stack.Protected>
 
-  return <Stack screenOptions={{ headerShown: false }}/>;
+      <Stack.Protected guard={!user}>
+        <Stack.Screen name="index" />
+      </Stack.Protected>
+    </Stack>
+  );
 }
