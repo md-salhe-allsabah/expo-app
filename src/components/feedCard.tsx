@@ -112,31 +112,31 @@ const FeedCard: React.FC<FeedCardProps> = ({ item }) => {
       </View>
 
       {/* Joke Content */}
-      <View className="rounded pt-2 pb-4 px-4 flex-row justify-between items-center">
-        <View>
-          <Text className="font-semibold mt-2 dark:text-neutral-300">
-            {item.setup}
-          </Text>
-          <Text className="mt-1 text-neutral-600 dark:text-neutral-400">
-            {item.punchline}
-          </Text>
-        </View>
+      
+<View className="rounded pt-2 pb-4 px-4 flex-row justify-between items-start">
+  <View className="flex-1 mr-3">
+    <Text className="font-semibold mt-2 dark:text-neutral-300">
+      {item.setup}
+    </Text>
 
-        <View>
-          <Pressable
-            onPress={() => {
-              setLiked(!liked);
-            }}
-            className="active:scale-125"
-          >
-            <Ionicons
-              name={liked ? "heart" : "heart-outline"}
-              size={24}
-              color="crimson"
-            />
-          </Pressable>
-        </View>
-      </View>
+    <Text className="mt-1 text-neutral-600 dark:text-neutral-400">
+      {item.punchline}
+    </Text>
+  </View>
+
+  <Pressable
+    onPress={() => setLiked((prev) => !prev)}
+    className="active:scale-125 p-1 mt-2"
+    hitSlop={8}
+  >
+    <Ionicons
+      name={liked ? "heart" : "heart-outline"}
+      size={24}
+      color="crimson"
+    />
+  </Pressable>
+</View>
+
     </View>
   );
 };

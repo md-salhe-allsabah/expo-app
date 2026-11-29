@@ -10,6 +10,7 @@ import React, { useEffect, useState } from "react";
 import { Pressable, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { auth } from "../../../firebaseConfig";
+import AppHeader from "@/components/AppHeader";
 
 const Settings = () => {
   const [userName, setUserName] = useState("");
@@ -38,11 +39,7 @@ const Settings = () => {
       className="flex-1 bg-neutral-300 dark:bg-neutral-800"
     >
       {/* Header */}
-      <View className="flex items-center justify-center bg-neutral-300 dark:bg-neutral-800 border-b border-neutral-400 dark:border-neutral-600 pt-1 pb-2">
-        <Text className="text-neutral-700 font-instrument tracking-wider dark:text-neutral-300 font-bold text-2xl">
-          Allsabah's App
-        </Text>
-      </View>
+      <AppHeader />
 
       {/* Account Details */}
       <View className="flex-1 px-5 pt-6">
