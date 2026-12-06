@@ -1,56 +1,136 @@
-# Welcome to your Expo app 👋
+# Expo App — Mobile Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<p align="center">
+  <a href="https://github.com/md-salhe-allsabah/expo-app">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+  </a>
+  <img src="https://img.shields.io/badge/Expo-SDK%2058-000020?style=for-the-badge&logo=expo" alt="Expo" />
+  <img src="https://img.shields.io/badge/React%20Native-0.88-61DAFB?style=for-the-badge&logo=react" alt="React Native" />
+  <img src="https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript" />
+</p>
 
-## Get started
+**Expo App** is a frontend-focused mobile application built using React Native and Expo. The project focuses on developing a modern mobile application architecture with reusable components, navigation, API communication, form management, and cross-platform development capabilities.
 
-1. Install dependencies
+## Features & Capabilities
 
-   ```bash
-   npm install
-   ```
+- **Cross-Platform Development:** Build mobile experiences using React Native and Expo.
+- **File-Based Navigation:** Navigation and routing powered by Expo Router.
+- **API Integration:** HTTP communication using Axios.
+- **Backend Services:** Firebase dependency for backend service integration.
+- **Form Management:** Form handling with React Hook Form.
+- **Local Storage:** Persistent client-side storage using AsyncStorage.
+- **Modern UI Styling:** Utility-first styling with NativeWind and Tailwind CSS.
+- **Animations:** Smooth UI interactions using React Native Reanimated.
+- **Reusable Components:** Modular and maintainable application structure.
 
-2. Start the app
+## Tech Stack
 
-   ```bash
-   npx expo start
-   ```
+| Technology | Purpose |
+| --- | --- |
+| React Native | Cross-platform mobile development |
+| Expo SDK 58 | Mobile development framework |
+| React 19 | UI development |
+| TypeScript | Type-safe development |
+| Expo Router | File-based navigation |
+| Firebase | Backend services |
+| Axios | HTTP requests |
+| AsyncStorage | Local data persistence |
+| React Hook Form | Form management |
+| NativeWind | Utility-first styling |
+| Reanimated | Animations |
 
-In the output, you'll find options to open the app in a
+## Getting Started
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Prerequisites
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Make sure you have installed:
 
-## Get a fresh project
+- Node.js
+- npm
+- Git
+- Expo Go or an Android/iOS development environment
 
-When you're ready, run:
+### 1. Clone the Repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/md-salhe-allsabah/expo-app.git
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+### 2. Navigate to the Project
 
-### Other setup steps
+```bash
+cd expo-app
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### 3. Install Dependencies
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. Start the Development Server
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+### 5. Run the Application
 
-Join our community of developers creating universal apps.
+After starting the development server, you can:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Scan the QR code using Expo Go.
+- Press `a` to open the Android emulator.
+- Press `i` to open the iOS simulator.
+- Press `w` to run the web version, where supported.
+
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm start` | Start the Expo development server |
+| `npm run android` | Run on Android |
+| `npm run ios` | Run on iOS |
+| `npm run web` | Run on the web |
+| `npm run lint` | Run Expo linting |
+| `npm run reset-project` | Reset the starter project |
+
+## Project Structure
+
+```text
+expo-app/
+│
+├── assets/             # Images, fonts, and static assets
+├── src/
+│   └── app/            # Application screens and routes
+├── my-expo-app/        # Additional project directory
+├── app.json            # Expo configuration
+├── package.json        # Dependencies and scripts
+├── tsconfig.json       # TypeScript configuration
+├── babel.config.js     # Babel configuration
+├── metro.config.js     # Metro bundler configuration
+├── tailwind.config.js  # Tailwind CSS configuration
+├── global.css          # Global styling
+└── README.md
+```
+
+## Development
+
+The application uses Expo's development environment to simplify the mobile development workflow. Components and screens can be developed within the application source directory, while Expo provides tools for testing and running the application across supported platforms.
+
+For more information:
+
+- [Expo Documentation](https://docs.expo.dev/)
+- [React Native Documentation](https://reactnative.dev/)
+- [Expo Router Documentation](https://docs.expo.dev/router/introduction/)
+- [Firebase Documentation](https://firebase.google.com/docs)
+
+## Connect
+
+- **GitHub:** https://github.com/md-salhe-allsabah
+- **Repository:** https://github.com/md-salhe-allsabah/expo-app
+
+---
+
+<p align="center">
+  Built with ❤️ using Expo and React Native
+</p>
